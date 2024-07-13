@@ -11,13 +11,13 @@ Read More about [BENQI coin](https://trueusdcoin.com/benqi-qi-coin-review/)
 
 PEPE World (PEWORLD) is a token on the Binance Coin blockchain. With a current price of $0, PEPE World boasts a 24-hour trading volume of $683.67M and a market capitalization of $3.08B, ranking it 37th among all cryptocurrencies.
 
-[Read More about PEPE World / PEPE]
+[Read More about [PEPE World](https://www.binance.com/en/price/pepe-world) / PEPE]
 
 ## BLACK COQINU / BCOQ
 
 BLACK COQINU (BCOQ) is a token built on the Solana blockchain, priced at $0.000000. It is listed on one exchange with a 24-hour trading volume of $14,973.10 and a market capitalization of $0, ranking 3383rd among all cryptocurrencies.
 
-[Read More about BLACK COQINU / BCOQ]
+[Read More about [BLACK COQINU](https://coinmarketcap.com/currencies/black-coqinu/)BLACK COQINU / BCOQ]
 
 ## MammothAI / MAMAI
 
