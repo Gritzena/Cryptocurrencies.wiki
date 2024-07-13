@@ -1,6 +1,7 @@
 The cryptocurrency landscape is continuously evolving, with new digital currencies being introduced regularly. Since Bitcoin's inception in 2008, the blockchain industry has grown significantly, bringing forth innovative projects and investment opportunities. This article highlights some of the most promising [new cryptocurrencies for 2024](https://trueusdcoin.com/best-new-cryptocurrencies-2024/).
 
-!["C:\Users\Sampath\Desktop\TUSD Site\360_F_365830030_WcVlhdXgKEcgUVKyjXOwr03ZxB7BsfLE.jpg"](testing)
+![360_F_365830030_WcVlhdXgKEcgUVKyjXOwr03ZxB7BsfLE](https://github.com/user-attachments/assets/19e4032c-6f1d-45e8-b711-925197947f17)
+
 
 ## BENQI Coin
 
