@@ -5,7 +5,7 @@ The cryptocurrency landscape is continuously evolving, with new digital currenci
 
 BENQI is a decentralized liquidity market protocol on the Avalanche blockchain.
 
-[Read More about BENQI Coin]
+Read More about [BENQI coin](https://trueusdcoin.com/benqi-qi-coin-review/)
 
 ## PEPE World / PEPE
 
