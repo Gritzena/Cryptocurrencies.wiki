@@ -13,7 +13,7 @@ PEPE World (PEWORLD) is a token on the Binance Coin blockchain. With a current p
 
 [Read More about PEPE World / PEPE]
 
-## ## ## BLACK COQINU / BCOQ
+## BLACK COQINU / BCOQ
 
 BLACK COQINU (BCOQ) is a token built on the Solana blockchain, priced at $0.000000. It is listed on one exchange with a 24-hour trading volume of $14,973.10 and a market capitalization of $0, ranking 3383rd among all cryptocurrencies.
 
@@ -67,7 +67,7 @@ BANG Decentralized bridges the gap between crypto enthusiasts and gamers, foster
 
 [Read More about BANG / BANG](
 
-## # CREW INU / CREW
+## CREW INU / CREW
 
 Crew Inu combines blockchain technology with a spacefaring adventure theme, creating a vibrant community for space enthusiasts and innovators.
 
@@ -79,7 +79,7 @@ Today, JOE is priced at $0.5314 with a 24-hour trading volume of $5.9 million. I
 
 [Read More about JOE / BIDEN]
 
-## ## ETH Trust Fund / ETF
+## ETH Trust Fund / ETF
 
 ETH Trust Fund is priced at $0.001481 with a 24-hour trading volume of $6,273.67. It has a market cap of $122,907 and experienced a 6.97% price increase in the last 24 hours.
 
